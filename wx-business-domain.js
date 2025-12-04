@@ -284,10 +284,10 @@
                 try {
                     await executeBatchLogic(list, logFn);
 
-                    runBtn.innerText = '完成! (2秒后关闭)';
+                    runBtn.innerText = '执行完毕!';
                     runBtn.style.background = '#1aad19';
                     setTimeout(() => {
-                        modal.style.display = 'none';
+                        // modal.style.display = 'none';
                         runBtn.disabled = false;
                         runBtn.innerText = '开始执行';
                         runBtn.style.background = '#07c160';
